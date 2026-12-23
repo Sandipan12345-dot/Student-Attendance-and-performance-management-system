@@ -1,0 +1,302 @@
+[
+    {
+        "student_id": "S001",
+        "date": "2026-12-07",
+        "status": "Present"
+    },
+    {
+        "student_id": "S002",
+        "date": "2026-12-07",
+        "status": "Present"
+    },
+    {
+        "student_id": "S003",
+        "date": "2026-12-07",
+        "status": "Present"
+    },
+    {
+        "student_id": "S004",
+        "date": "2026-12-07",
+        "status": "Present"
+    },
+    {
+        "student_id": "S005",
+        "date": "2026-12-07",
+        "status": "Absent"
+    },
+    {
+        "student_id": "S006",
+        "date": "2026-12-07",
+        "status": "Present"
+    },
+    {
+        "student_id": "S001",
+        "date": "2026-12-08",
+        "status": "Present"
+    },
+    {
+        "student_id": "S002",
+        "date": "2026-12-08",
+        "status": "Present"
+    },
+    {
+        "student_id": "S003",
+        "date": "2026-12-08",
+        "status": "Absent"
+    },
+    {
+        "student_id": "S004",
+        "date": "2026-12-08",
+        "status": "Present"
+    },
+    {
+        "student_id": "S005",
+        "date": "2026-12-08",
+        "status": "Present"
+    },
+    {
+        "student_id": "S006",
+        "date": "2026-12-08",
+        "status": "Present"
+    },
+    {
+        "student_id": "S001",
+        "date": "2026-12-09",
+        "status": "Present"
+    },
+    {
+        "student_id": "S002",
+        "date": "2026-12-09",
+        "status": "Present"
+    },
+    {
+        "student_id": "S003",
+        "date": "2026-12-09",
+        "status": "Absent"
+    },
+    {
+        "student_id": "S004",
+        "date": "2026-12-09",
+        "status": "Present"
+    },
+    {
+        "student_id": "S005",
+        "date": "2026-12-09",
+        "status": "Present"
+    },
+    {
+        "student_id": "S006",
+        "date": "2026-12-09",
+        "status": "Absent"
+    },
+    {
+        "student_id": "S001",
+        "date": "2026-12-10",
+        "status": "Present"
+    },
+    {
+        "student_id": "S002",
+        "date": "2026-12-10",
+        "status": "Absent"
+    },
+    {
+        "student_id": "S003",
+        "date": "2026-12-10",
+        "status": "Present"
+    },
+    {
+        "student_id": "S004",
+        "date": "2026-12-10",
+        "status": "Present"
+    },
+    {
+        "student_id": "S005",
+        "date": "2026-12-10",
+        "status": "Present"
+    },
+    {
+        "student_id": "S006",
+        "date": "2026-12-10",
+        "status": "Present"
+    },
+    {
+        "student_id": "S001",
+        "date": "2026-12-11",
+        "status": "Present"
+    },
+    {
+        "student_id": "S002",
+        "date": "2026-12-11",
+        "status": "Present"
+    },
+    {
+        "student_id": "S003",
+        "date": "2026-12-11",
+        "status": "Present"
+    },
+    {
+        "student_id": "S004",
+        "date": "2026-12-11",
+        "status": "Present"
+    },
+    {
+        "student_id": "S005",
+        "date": "2026-12-11",
+        "status": "Absent"
+    },
+    {
+        "student_id": "S006",
+        "date": "2026-12-11",
+        "status": "Present"
+    },
+    {
+        "student_id": "S001",
+        "date": "2026-12-14",
+        "status": "Present"
+    },
+    {
+        "student_id": "S002",
+        "date": "2026-12-14",
+        "status": "Present"
+    },
+    {
+        "student_id": "S003",
+        "date": "2026-12-14",
+        "status": "Absent"
+    },
+    {
+        "student_id": "S004",
+        "date": "2026-12-14",
+        "status": "Present"
+    },
+    {
+        "student_id": "S005",
+        "date": "2026-12-14",
+        "status": "Present"
+    },
+    {
+        "student_id": "S006",
+        "date": "2026-12-14",
+        "status": "Present"
+    },
+    {
+        "student_id": "S001",
+        "date": "2026-12-15",
+        "status": "Present"
+    },
+    {
+        "student_id": "S002",
+        "date": "2026-12-15",
+        "status": "Present"
+    },
+    {
+        "student_id": "S003",
+        "date": "2026-12-15",
+        "status": "Present"
+    },
+    {
+        "student_id": "S004",
+        "date": "2026-12-15",
+        "status": "Present"
+    },
+    {
+        "student_id": "S005",
+        "date": "2026-12-15",
+        "status": "Present"
+    },
+    {
+        "student_id": "S006",
+        "date": "2026-12-15",
+        "status": "Absent"
+    },
+    {
+        "student_id": "S001",
+        "date": "2026-12-16",
+        "status": "Present"
+    },
+    {
+        "student_id": "S002",
+        "date": "2026-12-16",
+        "status": "Present"
+    },
+    {
+        "student_id": "S003",
+        "date": "2026-12-16",
+        "status": "Present"
+    },
+    {
+        "student_id": "S004",
+        "date": "2026-12-16",
+        "status": "Present"
+    },
+    {
+        "student_id": "S005",
+        "date": "2026-12-16",
+        "status": "Absent"
+    },
+    {
+        "student_id": "S006",
+        "date": "2026-12-16",
+        "status": "Present"
+    },
+    {
+        "student_id": "S001",
+        "date": "2026-12-17",
+        "status": "Present"
+    },
+    {
+        "student_id": "S002",
+        "date": "2026-12-17",
+        "status": "Present"
+    },
+    {
+        "student_id": "S003",
+        "date": "2026-12-17",
+        "status": "Absent"
+    },
+    {
+        "student_id": "S004",
+        "date": "2026-12-17",
+        "status": "Present"
+    },
+    {
+        "student_id": "S005",
+        "date": "2026-12-17",
+        "status": "Present"
+    },
+    {
+        "student_id": "S006",
+        "date": "2026-12-17",
+        "status": "Present"
+    },
+    {
+        "student_id": "S001",
+        "date": "2026-12-18",
+        "status": "Present"
+    },
+    {
+        "student_id": "S002",
+        "date": "2026-12-18",
+        "status": "Present"
+    },
+    {
+        "student_id": "S003",
+        "date": "2026-12-18",
+        "status": "Present"
+    },
+    {
+        "student_id": "S004",
+        "date": "2026-12-18",
+        "status": "Present"
+    },
+    {
+        "student_id": "S005",
+        "date": "2026-12-18",
+        "status": "Present"
+    },
+    {
+        "student_id": "S006",
+        "date": "2026-12-18",
+        "status": "Present"
+    }
+]

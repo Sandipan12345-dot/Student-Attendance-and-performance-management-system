@@ -1,0 +1,26 @@
+============================================================
+   SmartCampus - Student Attendance & Performance Report
+============================================================
+
+Total students            : 6
+Average attendance        : 83.3%
+Class average marks       : 69.75
+
+TOP 3 PERFORMERS (by average marks)
+------------------------------------------------------------
+1. S004  Ananya Iyer           AIML   Average: 89.0
+2. S001  Aarav Sharma          CSE    Average: 85.75
+3. S002  Diya Nair             CSE    Average: 71.75
+
+STUDENTS BELOW 75% ATTENDANCE
+------------------------------------------------------------
+- S003  Rohan Gupta           AIML   Attendance: 60.0%
+- S005  Karthik Reddy         ECE    Attendance: 70.0%
+
+DEPARTMENT-WISE SUMMARY
+------------------------------------------------------------
+AIML     Students: 2    Avg marks: 67.0      Avg attendance: 80.0%
+CSE      Students: 2    Avg marks: 78.75     Avg attendance: 95.0%
+ECE      Students: 2    Avg marks: 63.5      Avg attendance: 75.0%
+
+============================================================

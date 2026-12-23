@@ -1,0 +1,25 @@
+student_id,subject,marks
+S001,Mathematics,88
+S001,Physics,82
+S001,Python Programming,95
+S001,English,78
+S002,Mathematics,72
+S002,Physics,65
+S002,Python Programming,80
+S002,English,70
+S003,Mathematics,35
+S003,Physics,42
+S003,Python Programming,48
+S003,English,55
+S004,Mathematics,91
+S004,Physics,87
+S004,Python Programming,93
+S004,English,85
+S005,Mathematics,58
+S005,Physics,38
+S005,Python Programming,62
+S005,English,70
+S006,Mathematics,66
+S006,Physics,74
+S006,Python Programming,59
+S006,English,81
